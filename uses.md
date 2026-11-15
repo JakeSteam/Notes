@@ -30,3 +30,4 @@
 - Headphones: [Galaxy Buds3 Pro (White)](https://www.samsung.com/uk/audio-sound/galaxy-buds/galaxy-buds3-pro-white-sm-r630nzwaeua/)
 - eReader: [Kindle Paperwhite (v5)](https://www.amazon.co.uk/dp/B09TMF6742/) *([comparison article to v3](https://jakelee.co.uk/kindle-paperwhite-3-vs-paperwhite-5/))*
 - Tablet: [Lenovo Idea Tab](https://www.lenovo.com/gb/en/p/tablets/idea-tab-series/lenovo-idea-tab/zafr0384gb)
+- Gaming: [Anbernic RG 406V (Black Transparent)](https://anbernic.com/products/rg-406v?variant=45589479260417)
