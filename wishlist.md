@@ -26,6 +26,7 @@ Books I'd especially like (they're probably cheaper elsewhere, e.g. [AbeBooks](h
 - £100+
   - [LEGO McLaren MCL39 F1](https://www.lego.com/en-gb/product/mclaren-mcl39-f1-car-42228)
   - [LEGO NASA Artemis SLS](https://www.lego.com/en-gb/product/nasa-artemis-space-launch-system-10341)
+  - [LEGO Dune Shai-Hulud](https://www.lego.com/en-gb/product/dune-shai-hulud-sandworm-of-arrakis-11392)
 - £50 - £100
   - [(6x) NASA Space Set Collection](https://decadastore.com/products/cada-nasa-space-set-c56041w-c56046w)
   - [LEGO Artemis SLS (Technic)](https://www.lego.com/en-gb/product/nasa-artemis-space-launch-system-rocket-42221)
