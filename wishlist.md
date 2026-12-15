@@ -20,6 +20,7 @@ Books I'd especially like (they're probably cheaper elsewhere, e.g. [AbeBooks](h
 - [The Art of the Octocat](https://www.thegithubshop.com/1536824-00-art-of-the-octocat-book)
 - [The Art of the Mass Effect Universe](https://www.amazon.co.uk/dp/1595827684/)
 - [Typeset in the Future: Typography and Design in Science Fiction Movies](https://www.amazon.co.uk/dp/1419727141/)
+- [Half-Life 2: Raising the Bar](https://www.darkhorsedirect.com/products/half-life-2-raising-the-bar-hc-revised-edition)
 
 ### Lego & similar
 
